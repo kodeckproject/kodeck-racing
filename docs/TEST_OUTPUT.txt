@@ -1,0 +1,50 @@
+Fast rounding: 131073 cases; direct road spans: 1280 native/swapped aligned/unaligned cases OK
+Block tiles: 4 stripe sizes, 100 overlapping triangles, depth and RGB565 match
+Depth blocks: 100000 unsigned mask cases and 18 overlapping span cases OK
+Packed RGB565: 4194304 bounded combinations and 12544 fallback/boundary combinations OK
+Batched projection: 90 OPT ON/OFF image and count cases OK
+TURBO: 80 car image and triangle count equivalence cases; depth clear bounds OK
+MAX: fresh profile, touch and Y, saved cap/credits OK; max road error (m) 0.00286102
+HIGH effects switches, texture dependency, persistence OK
+Exact UV walk: 833702 perspective samples, skips and fallback OK
+Road scanline compositor: 2000 randomized clipped/layered cases, both byte orders; expanded sky cache OK
+Direct triangle clipping/coverage (10000 cases), sky cache keys and exact native copy OK
+Native RGB565 copy/fill, clipping, exact road LUT and DMA profiling OK
+FLOAT/FIXED coverage and color, XTENSA host fallback, mode persistence, stage diagnostics OK
+ENV: 15 track/resolution pairs, parallel/sequential image equivalence and switch persistence OK
+ROAD: 160 identical images; 160 split, 0 fallback (sampled frames) OK
+AUTO TUNE: trimmed scores, mode coverage, DMA validity, cancellation, winner persistence, cap and quality preservation OK
+CYCLES: rollover, 32-frame rolling mean, independent core counters, UI enable/disable and race sampling OK
+Gouraud interpolation, perspective UV texture sampling, depth occlusion and tile reset OK
+Steering: 40 track/speed/direction cases, normal yaw, no false drift, self-centering, stationary steering and handbrake drift OK
+Battery HUD independent toggles, voltage/percent/both/off, reload, 1Hz cache OK
+Touch-only settings, track picker, diagnostic buttons, garage/tuning, career, lobby, pause and hold/multitouch protection OK
+Engineering rolling profile, UI navigation, overlay persistence OK
+New tracks, snow physics, independent record keys, music timing, FX priority, music toggle and persistence OK
+Mesh, resolution, garage, upgrade limit, race, allocation fallback and 45 track/quality/resolution combinations, periodic road, AI finish, lap timing, full race and single payout, physics, gears, nitro, drift, surfaces, upgrade effects, substeps, tuning geometry, purchases, re-equip, persistence and transmission/suspension, career progression, difficulty, save/resume, full career race and one-time bonus OK
+Bay Seven story tests passed
+Stock 1  pos 1 time 123.48 lap 40.00 drift 0.00 gates 0 pass 1 gold 1 credits 300
+Stock 2  pos 1 time 122.38 lap 39.73 drift 0.00 gates 3 pass 1 gold 1 credits 750
+Stock 3  pos 1 time 125.31 lap 40.69 drift 0.00 gates 0 pass 1 gold 1 credits 1200
+Stock 4  pos 1 time 123.43 lap 40.00 drift 0.00 gates 0 pass 1 gold 1 credits 1875
+Stock 5  pos 1 time 132.81 lap 40.00 drift 2.34 gates 0 pass 1 gold 0 credits 2375
+Stock 6  pos 1 time 122.43 lap 40.00 drift 0.00 gates 3 pass 1 gold 1 credits 3125
+Stock 7  pos 1 time 123.18 lap 40.00 drift 0.00 gates 0 pass 1 gold 1 credits 4100
+Stock 8  pos 1 time 125.40 lap 40.69 drift 0.00 gates 0 pass 1 gold 0 credits 5100
+Tuned 1  pos 1 time 104.84 lap 34.29 drift 0.00 gates 0 pass 1 gold 1 credits 300
+Tuned 2  pos 1 time 104.11 lap 34.02 drift 0.00 gates 3 pass 1 gold 1 credits 750
+Tuned 3  pos 1 time 106.58 lap 34.86 drift 0.00 gates 0 pass 1 gold 1 credits 1200
+Tuned 4  pos 1 time 104.84 lap 34.29 drift 0.00 gates 0 pass 1 gold 1 credits 1875
+Tuned 5  pos 1 time 107.77 lap 34.29 drift 2.86 gates 0 pass 1 gold 1 credits 2625
+Tuned 6  pos 1 time 104.98 lap 34.29 drift 0.00 gates 3 pass 1 gold 1 credits 3375
+Tuned 7  pos 1 time 104.85 lap 34.29 drift 0.00 gates 0 pass 1 gold 1 credits 4350
+Tuned 8  pos 1 time 106.58 lap 34.86 drift 0.00 gates 0 pass 1 gold 1 credits 5850
+Duel UI: Lost and search, Y/touch leave, disconnection, results, A/touch rematches, peer departure, credit preservation OK
+Minimap: 5 routes, lap boundaries, 36000 positions, AI and duel markers, HUD clearance OK
+Adaptive thresholds and recovery, P95, menu and sky caches, FAST/MAX and pause settings OK
+Studio controls and saves, 720 camera fits, 180 cached poses on two backgrounds OK
+720 pixel-exact fixed/turbo pairs, valid indices and normals OK
+Seven themes, timing, rollover, FX and bass, one-shot victory and concurrent engine OK
+Surface: 19840 clipped rows across five tracks, wet/dry, 1280 indexed spans and guard words OK
+Network: discovery, join, countdown, packet loss, tuning, rank, symmetric draws, finality, 8 rematches, legacy peer, leave, timeout OK
+DMA mocked target path: byte-order probe, immutable staging, wait-before-reuse, sync transition, SD busy and allocation fallback, zero-copy FLIP alternation and mode transitions OK
